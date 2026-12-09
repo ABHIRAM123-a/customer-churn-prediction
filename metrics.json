@@ -1,0 +1,26 @@
+{
+  "cv": {
+    "Baseline (always 'Churn')": {
+      "accuracy": 0.882,
+      "roc_auc": 0.5,
+      "f1": 0.938,
+      "recall": 1.0,
+      "precision": 0.882
+    },
+    "Logistic Regression": {
+      "accuracy": 0.894,
+      "roc_auc": 0.982,
+      "f1": 0.936,
+      "recall": 0.88,
+      "precision": 1.0
+    },
+    "Random Forest": {
+      "accuracy": 1.0,
+      "roc_auc": 1.0,
+      "f1": 1.0,
+      "recall": 1.0,
+      "precision": 1.0
+    }
+  },
+  "test_roc_auc": 0.9896831245394252
+}
